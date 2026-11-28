@@ -1,7 +1,7 @@
 # Hi, I'm Srijan Banerjee 👋
 **Backend Developer · DevOps Engineer · Data Analyst**
 
-I build backend systems and AI-powered applications with Python: REST APIs, async workflows, LLM integrations, caching, databases and document pipelines. I also containerize and ship what I build, using Docker and CI/CD.
+I build backend systems and AI-powered apps in Python: REST APIs, async workflows, LLM integrations, caching, databases and document pipelines. I don't stop at "it works". I containerize and ship what I build with Docker and CI/CD, so it runs reliably anywhere.
 
 B.Tech CSE graduate based in New Delhi, open to entry-level Python Backend, DevOps Engineer, Data Analyst and AI Development roles.
 
